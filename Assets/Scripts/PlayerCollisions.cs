@@ -2,6 +2,9 @@ using UnityEngine;
 
 public class PlayerCollisions : MonoBehaviour
 {
+    [SerializeField] private float doorOpenTime = 3.0f;
+    [SerializeField] private AudioClip doorOpenSound;
+    [SerializeField] private AudioClip doorShutSound;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -17,7 +20,7 @@ public class PlayerCollisions : MonoBehaviour
     //Collision detection
     private void OnControllerColliderHit(ControllerColliderHit hit)
     {
-        if(hit.gameObject.CompareTag("Arch"))
+        if(hit.gameObject.CompareTag("Cow"))
         {
             //print("1");
             UnderArch();
