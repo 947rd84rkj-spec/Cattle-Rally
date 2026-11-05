@@ -2,9 +2,20 @@ using UnityEngine;
 
 public class PlayerCollisions : MonoBehaviour
 {
+    [SerializeField] private GameObject door;
+    private float doorTimer = 0.0f;
+
     [SerializeField] private float doorOpenTime = 3.0f;
     [SerializeField] private AudioClip doorOpenSound;
     [SerializeField] private AudioClip doorShutSound;
+
+    private void OpenDoor()
+    {
+        if (!doorisopen)
+        {
+            audio.PlayOne;
+        }
+    }
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
