@@ -74,10 +74,10 @@ public class PlayerCollisions : MonoBehaviour
 
     }
     //void ShutDoor
-   // {
-   //     doorAnimator.SetBool("doorOpen",false);
+   //{
+   // doorAnimator.SetBool("doorOpen",false);
 
-  //      startDoorTimer = false;
+    //startDoorTimer = false;
 }
 
 
