@@ -6,6 +6,8 @@ TagManager:
   tags:
   - CinemachineTarget
   - Arch
+  - Cow
+  - houseDoor
   layers:
   - Default
   - TransparentFX
