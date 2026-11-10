@@ -50,6 +50,7 @@ private float doorTimer = 0.0f;
     // Start the door timer
     startDoorTimer = true;
     }
+    
     // Custom shut door method
     void ShutDoor()
     {
