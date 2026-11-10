@@ -8,6 +8,7 @@ TagManager:
   - Arch
   - Cow
   - houseDoor
+  - pickup
   layers:
   - Default
   - TransparentFX
