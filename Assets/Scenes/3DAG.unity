@@ -8110,7 +8110,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: db776e5430d19254db464b0b31bca46d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  door: {fileID: 0}
+  door: {fileID: 1725571629}
   doorOpenSound: {fileID: 0}
   doorShutSound: {fileID: 0}
   doorOpenTime: 3
