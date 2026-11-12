@@ -11,7 +11,6 @@ private new AudioSource audio; // Will hold the AudioSource component
 private bool doorIsOpen; // To determine current state of door
 private bool startDoorTimer = false;
 
-
 // Battery Sound
 [SerializeField] private AudioClip pickupCollectSound;
 
