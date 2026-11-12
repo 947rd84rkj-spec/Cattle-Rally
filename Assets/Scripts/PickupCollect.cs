@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 
-public class BatteryCollision : MonoBehaviour
+public class PickupCollect : MonoBehaviour
 {
     //Battery collection logic
 

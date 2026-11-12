@@ -10,6 +10,11 @@ public class PlayerCollision : MonoBehaviour
 private new AudioSource audio; // Will hold the AudioSource component
 private bool doorIsOpen; // To determine current state of door
 private bool startDoorTimer = false;
+
+
+// Battery Sound
+[SerializeField] private AudioClip pickupCollectSound;
+
 private float doorTimer = 0.0f;
 [SerializeField] private float doorOpenTime = 3.0f;
     void Start()
@@ -34,11 +39,13 @@ private float doorTimer = 0.0f;
     }
     private void OnControllerColliderHit(ControllerColliderHit hit)
     {
-// Check if the player hits an object with the houseDoor tag
-    if (hit.gameObject.CompareTag("houseDoor"))
+    // Check if the player hits an object with the houseDoor tag
+    if (hit.gameObject.CompareTag("houseDoor") && PickupCollect.pickupAmount >= 4)
         {
         // print("Hit the door!");
         OpenDoor(); // This is a custom method call
+
+        PickupCollect.hud.enabled = false;
         }
     }
     // Custom open door method
@@ -59,5 +66,18 @@ private float doorTimer = 0.0f;
     doorAnimator.SetBool("doorOpen", false);
     // Stop the door timer
     startDoorTimer = false;
+    }
+
+    //pickup collection
+    void OnTriggerEnter(Collider coll)
+    {
+        if(coll.gameObject.CompareTag("pickup"))
+        {
+            PickupCollect.pickupAmount++;
+
+            audio.PlayOneShot(pickupCollectSound);
+
+            transform.position = new Vector3(200f, 0f, 140f);
+        }
     }
 }
