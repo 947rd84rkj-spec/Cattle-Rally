@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections;
 
 public class PlayerCollision : MonoBehaviour
 {
@@ -13,6 +14,11 @@ private bool startDoorTimer = false;
 
 // Battery Sound
 [SerializeField] private AudioClip pickupCollectSound;
+
+    //Spawn Point
+    [SerializeField] private Transform spawnPoint;
+
+    private bool isRespawning = false; 
 
 private float doorTimer = 0.0f;
 [SerializeField] private float doorOpenTime = 3.0f;
@@ -46,6 +52,28 @@ private float doorTimer = 0.0f;
 
         PickupCollect.hud.enabled = false;
         }
+        else if(hit.gameObject.CompareTag("houseDoor") && PickupCollect.pickupAmount < 4)
+        {
+            PickupCollect.hud.enabled = true;
+
+            TextHints.message = "This door needs power to open...";
+
+            TextHints.textOn = true;
+        }
+
+        if(hit.gameObject.CompareTag("water")  && !isRespawning)
+        {
+            isRespawning = true;
+
+            TextHints.message = "Cant go there!";
+
+            TextHints.textOn = true;
+
+            StartCoroutine(Respawn(2.0f));
+
+            Time.timeScale = 0;
+        }
+
     }
     // Custom open door method
     void OpenDoor()
@@ -76,7 +104,18 @@ private float doorTimer = 0.0f;
 
             audio.PlayOneShot(pickupCollectSound);
 
-            transform.position = new Vector3(200f, 0f, 140f);
+            
         }
+    }
+
+    private IEnumerator Respawn(float delay)
+    {
+        yield return new WaitForSecondsRealtime(delay);
+
+        transform.position = spawnPoint.position;
+
+        isRespawning = false;
+
+        Time.timeScale = 1;
     }
 }

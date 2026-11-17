@@ -9,6 +9,7 @@ TagManager:
   - Cow
   - houseDoor
   - pickup
+  - water
   layers:
   - Default
   - TransparentFX
