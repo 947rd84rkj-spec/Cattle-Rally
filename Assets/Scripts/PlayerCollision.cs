@@ -7,6 +7,8 @@ public class PlayerCollision : MonoBehaviour
     [SerializeField] private GameObject door;
     [SerializeField] private AudioClip doorOpenSound;
     [SerializeField] private AudioClip doorShutSound;
+    private float doorTimer = 0.0f;
+    [SerializeField] private float doorOpenTime = 3.0f;
     Animator doorAnimator;
 private new AudioSource audio; // Will hold the AudioSource component
 private bool doorIsOpen; // To determine current state of door
@@ -18,10 +20,22 @@ private bool startDoorTimer = false;
     //Spawn Point
     [SerializeField] private Transform spawnPoint;
 
+    // Cows
+    [SerializeField] private GameObject cow1;
+    [SerializeField] private GameObject cow2;
+    [SerializeField] private GameObject cow3;
+    [SerializeField] private GameObject cow4;
+    [SerializeField] private GameObject cow5;
+    [SerializeField] private GameObject cow6; 
+    [SerializeField] private Transform cowSpawn1;
+    [SerializeField] private Transform cowSpawn2;
+    [SerializeField] private Transform cowSpawn3;
+    [SerializeField] private Transform cowSpawn4;
+    [SerializeField] private Transform cowSpawn5;
+    [SerializeField] private Transform cowSpawn6;
+
     private bool isRespawning = false; 
 
-private float doorTimer = 0.0f;
-[SerializeField] private float doorOpenTime = 3.0f;
     void Start()
 
     {
@@ -69,7 +83,7 @@ private float doorTimer = 0.0f;
 
             TextHints.textOn = true;
 
-            StartCoroutine(Respawn(2.0f));
+            StartCoroutine(Respawn(1.0f));
 
             Time.timeScale = 0;
         }
@@ -104,7 +118,12 @@ private float doorTimer = 0.0f;
 
             audio.PlayOneShot(pickupCollectSound);
 
-            
+            cow1.transform.position = cowSpawn1.position;
+            cow2.transform.position = cowSpawn2.position;
+            cow3.transform.position = cowSpawn3.position;
+            cow4.transform.position = cowSpawn4.position;
+            cow5.transform.position = cowSpawn5.position;
+            cow6.transform.position = cowSpawn6.position;
         }
     }
 

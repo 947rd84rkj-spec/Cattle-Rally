@@ -6,10 +6,14 @@ TagManager:
   tags:
   - CinemachineTarget
   - Arch
-  - Cow
   - houseDoor
   - pickup
-  - water
+  - Cow1
+  - Cow2
+  - Cow3
+  - Cow4
+  - Cow5
+  - Cow6
   layers:
   - Default
   - TransparentFX

@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 784496100184227540}
   - component: {fileID: 3188662661080535596}
   - component: {fileID: 3841120982915119348}
-  - component: {fileID: 3752926214718035897}
+  - component: {fileID: 5309786024405698572}
   m_Layer: 0
   m_Name: SM_LowpolyAnimal_Cow
   m_TagString: pickup
@@ -91,7 +91,7 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &3752926214718035897
+--- !u!65 &5309786024405698572
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}

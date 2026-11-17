@@ -835,11 +835,47 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: abc00000000011407088866797274070, type: 3}
+--- !u!1 &221998938 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 449049208656984293, guid: b4c3c749a6ff70745956907996578b87, type: 3}
+  m_PrefabInstance: {fileID: 549723423}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &266354936 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5852832209860118026, guid: 8314a0bd8dcbd85488e2407a0d3f5d99, type: 3}
   m_PrefabInstance: {fileID: 1799237868}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &286199354
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 286199355}
+  m_Layer: 0
+  m_Name: Cow Spawn 6
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &286199355
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 286199354}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 193.56, y: -0.20235805, z: 140.41}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &306155806 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 570426054858148555, guid: 39c74c1025e00fa48ada3437fbef223a, type: 3}
@@ -1259,6 +1295,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5514605133814235683, guid: d3ba157d3fa381542a58e4135b89374a, type: 3}
   m_PrefabInstance: {fileID: 474869376}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &489283734 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 449049208656984293, guid: b4c3c749a6ff70745956907996578b87, type: 3}
+  m_PrefabInstance: {fileID: 1453347167}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &497327370
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1585,11 +1626,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 449049208656984293, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_Name
-      value: SM_LowpolyAnimal_Cow (5)
+      value: Cow 6
       objectReference: {fileID: 0}
     - target: {fileID: 449049208656984293, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_TagString
-      value: Cow
+      value: pickup
       objectReference: {fileID: 0}
     - target: {fileID: 784496100184227540, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2314,6 +2355,37 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: abc00000000011407088866797274070, type: 3}
+--- !u!1 &709900503
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 709900504}
+  m_Layer: 0
+  m_Name: Cow Spawn 2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &709900504
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 709900503}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 201.27, y: -0.20235805, z: 130.37}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &715456844 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8616685848737228372, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
@@ -2843,6 +2915,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 2978993476332076525, guid: 13c9cee80c690d443b28a9fe221c3a2c, type: 3}
   m_PrefabInstance: {fileID: 803991116}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &806123063 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 449049208656984293, guid: b4c3c749a6ff70745956907996578b87, type: 3}
+  m_PrefabInstance: {fileID: 2031446176}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &821306928
 PrefabInstance:
@@ -4425,6 +4502,37 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ff5d7e585281b824c8fba652841af94a, type: 3}
+--- !u!1 &1128759387
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1128759388}
+  m_Layer: 0
+  m_Name: Cow Spawn 3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1128759388
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1128759387}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 201.27, y: -0.20235805, z: 135.4}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1158562922
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4435,11 +4543,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 449049208656984293, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_Name
-      value: SM_LowpolyAnimal_Cow (4)
+      value: Cow 5
       objectReference: {fileID: 0}
     - target: {fileID: 449049208656984293, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_TagString
-      value: Cow
+      value: pickup
       objectReference: {fileID: 0}
     - target: {fileID: 784496100184227540, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4558,11 +4666,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 449049208656984293, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_Name
-      value: SM_LowpolyAnimal_Cow (3)
+      value: Cow 4
       objectReference: {fileID: 0}
     - target: {fileID: 449049208656984293, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_TagString
-      value: Cow
+      value: pickup
       objectReference: {fileID: 0}
     - target: {fileID: 784496100184227540, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4682,6 +4790,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 4618499315715640417, guid: 7f124d3cf7aea204fb73e9d9578e3ca6, type: 3}
   m_PrefabInstance: {fileID: 378488248}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1204635816 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 449049208656984293, guid: b4c3c749a6ff70745956907996578b87, type: 3}
+  m_PrefabInstance: {fileID: 1158562922}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &1249993395 stripped
 Transform:
@@ -4941,6 +5054,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 39c74c1025e00fa48ada3437fbef223a, type: 3}
+--- !u!1 &1289117455 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 449049208656984293, guid: b4c3c749a6ff70745956907996578b87, type: 3}
+  m_PrefabInstance: {fileID: 1177621762}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1332800434
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5222,6 +5340,37 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5514605133814235683, guid: d3ba157d3fa381542a58e4135b89374a, type: 3}
   m_PrefabInstance: {fileID: 1357433122}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1359723003
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1359723004}
+  m_Layer: 0
+  m_Name: Cow Spawn 4
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1359723004
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1359723003}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 193.91, y: -0.20235805, z: 130.37}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1362153788
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5594,7 +5743,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 449049208656984293, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_Name
-      value: SM_LowpolyAnimal_Cow
+      value: Cow 2
       objectReference: {fileID: 0}
     - target: {fileID: 784496100184227540, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_LocalPosition.x
@@ -6185,6 +6334,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: abc00000000006115977089692479407, type: 3}
+--- !u!1 &1721467905 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 449049208656984293, guid: b4c3c749a6ff70745956907996578b87, type: 3}
+  m_PrefabInstance: {fileID: 2033827453}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1725571628
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7281,6 +7435,37 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: de22840194b25b44dbee79fa8f721375, type: 3}
+--- !u!1 &1983879028
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1983879029}
+  m_Layer: 0
+  m_Name: Cow Spawn 1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1983879029
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1983879028}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 201.27, y: -0.20235805, z: 138.51}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1988949718
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7531,7 +7716,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 449049208656984293, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_Name
-      value: SM_LowpolyAnimal_Cow (1)
+      value: Cow 1
       objectReference: {fileID: 0}
     - target: {fileID: 784496100184227540, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_LocalPosition.x
@@ -7543,7 +7728,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 784496100184227540, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 138.51
+      value: 48.26
       objectReference: {fileID: 0}
     - target: {fileID: 784496100184227540, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_LocalRotation.w
@@ -7573,6 +7758,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3752926214718035897, guid: b4c3c749a6ff70745956907996578b87, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7588,7 +7777,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 449049208656984293, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_Name
-      value: SM_LowpolyAnimal_Cow (2)
+      value: Cow 3
       objectReference: {fileID: 0}
     - target: {fileID: 784496100184227540, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_LocalPosition.x
@@ -7771,6 +7960,37 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1163174308312801954, guid: ff5d7e585281b824c8fba652841af94a, type: 3}
   m_PrefabInstance: {fileID: 1128175288}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2126448328
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2126448329}
+  m_Layer: 0
+  m_Name: Cow Spawn 5
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2126448329
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2126448328}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 193.19, y: -0.20235805, z: 136.09}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &2129547480
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7945,6 +8165,10 @@ PrefabInstance:
     - target: {fileID: 9005220659476430821, guid: 2d3a85ecde41a8246a79669975912b74, type: 3}
       propertyPath: far clip plane
       value: 500
+      objectReference: {fileID: 0}
+    - target: {fileID: 9005220659476430821, guid: 2d3a85ecde41a8246a79669975912b74, type: 3}
+      propertyPath: near clip plane
+      value: 0.1
       objectReference: {fileID: 0}
     - target: {fileID: 9005220659476430821, guid: 2d3a85ecde41a8246a79669975912b74, type: 3}
       propertyPath: orthographic size
@@ -8261,9 +8485,21 @@ MonoBehaviour:
   door: {fileID: 1725571629}
   doorOpenSound: {fileID: 8300000, guid: a7a46655edb681147879b7107429f76e, type: 3}
   doorShutSound: {fileID: 8300000, guid: 31885ee7837c740449681079db8f5fa5, type: 3}
+  doorOpenTime: 3
   pickupCollectSound: {fileID: 8300000, guid: 66640ea0c7a104665b27f562d014d7cf, type: 3}
   spawnPoint: {fileID: 206497371}
-  doorOpenTime: 3
+  cow1: {fileID: 806123063}
+  cow2: {fileID: 489283734}
+  cow3: {fileID: 1721467905}
+  cow4: {fileID: 1289117455}
+  cow5: {fileID: 1204635816}
+  cow6: {fileID: 221998938}
+  cowSpawn1: {fileID: 1983879029}
+  cowSpawn2: {fileID: 709900504}
+  cowSpawn3: {fileID: 1128759388}
+  cowSpawn4: {fileID: 1359723004}
+  cowSpawn5: {fileID: 2126448329}
+  cowSpawn6: {fileID: 286199355}
 --- !u!82 &5393215579111688484
 AudioSource:
   m_ObjectHideFlags: 0
@@ -8369,6 +8605,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1322753380729825397, guid: 9c489a8547f4d9e4387da15a4ff82c81, type: 3}
+      propertyPath: Priority.Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1322753380729825397, guid: 9c489a8547f4d9e4387da15a4ff82c81, type: 3}
+      propertyPath: Priority.m_Value
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 1322753380729825397, guid: 9c489a8547f4d9e4387da15a4ff82c81, type: 3}
+      propertyPath: m_LegacyPriority
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1322753380729825397, guid: 9c489a8547f4d9e4387da15a4ff82c81, type: 3}
+      propertyPath: Lens.NearClipPlane
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1322753380729825397, guid: 9c489a8547f4d9e4387da15a4ff82c81, type: 3}
+      propertyPath: m_StreamingVersion
+      value: 20241001
+      objectReference: {fileID: 0}
     - target: {fileID: 1322753380729825397, guid: 9c489a8547f4d9e4387da15a4ff82c81, type: 3}
       propertyPath: Target.TrackingTarget
       value: 
@@ -8560,3 +8816,9 @@ SceneRoots:
   - {fileID: 1976550530}
   - {fileID: 945959325}
   - {fileID: 206497371}
+  - {fileID: 1983879029}
+  - {fileID: 709900504}
+  - {fileID: 1128759388}
+  - {fileID: 1359723004}
+  - {fileID: 2126448329}
+  - {fileID: 286199355}
