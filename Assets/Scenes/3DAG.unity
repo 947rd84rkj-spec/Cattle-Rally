@@ -8,8 +8,8 @@ OcclusionCullingSettings:
     smallestOccluder: 5
     smallestHole: 0.25
     backfaceThreshold: 100
-  m_SceneGUID: 00000000000000000000000000000000
-  m_OcclusionCullingData: {fileID: 0}
+  m_SceneGUID: 4283a7c2a722dfd4fbdd7326017b2eab
+  m_OcclusionCullingData: {fileID: 36300000, guid: 1c3ec97582837bd468ae4dd8cf6e42c7, type: 2}
 --- !u!104 &2
 RenderSettings:
   m_ObjectHideFlags: 0
@@ -1630,7 +1630,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 449049208656984293, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_TagString
-      value: pickup
+      value: Cow6
       objectReference: {fileID: 0}
     - target: {fileID: 784496100184227540, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1770,6 +1770,55 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 550498572}
   m_CullTransparentMesh: 1
+--- !u!1 &558500033
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 558500035}
+  - component: {fileID: 558500034}
+  m_Layer: 0
+  m_Name: Post-Processing
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &558500034
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 558500033}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 172515602e62fb746b5d573b38a5fe58, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.Volume
+  m_IsGlobal: 1
+  priority: 0
+  blendDistance: 0
+  weight: 1
+  sharedProfile: {fileID: 11400000, guid: ae274a88db56dbf41a05d054a2cff343, type: 2}
+--- !u!4 &558500035
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 558500033}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.71643066, y: 2.7050085, z: 5.853714}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &577424706
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3609,6 +3658,8 @@ MonoBehaviour:
   pickup2Tex: {fileID: 2800000, guid: 2b935da67c4214640be7bb935073c6e1, type: 3}
   pickup3Tex: {fileID: 2800000, guid: 5dafa6a4ad3a142e0b20f6a25d69aaad, type: 3}
   pickup4Tex: {fileID: 2800000, guid: fb837420ad314429c9fd7e00cd0f3b29, type: 3}
+  pickup5Tex: {fileID: 0}
+  pickup6Tex: {fileID: 0}
   pickup0Tex: {fileID: 2800000, guid: ba7851f276e57489f835fbb62d09e2f8, type: 3}
 --- !u!1001 &964217816
 PrefabInstance:
@@ -4547,7 +4598,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 449049208656984293, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_TagString
-      value: pickup
+      value: Cow5
       objectReference: {fileID: 0}
     - target: {fileID: 784496100184227540, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4670,7 +4721,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 449049208656984293, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_TagString
-      value: pickup
+      value: Cow4
       objectReference: {fileID: 0}
     - target: {fileID: 784496100184227540, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5744,6 +5795,10 @@ PrefabInstance:
     - target: {fileID: 449049208656984293, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_Name
       value: Cow 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 449049208656984293, guid: b4c3c749a6ff70745956907996578b87, type: 3}
+      propertyPath: m_TagString
+      value: Cow2
       objectReference: {fileID: 0}
     - target: {fileID: 784496100184227540, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_LocalPosition.x
@@ -7718,6 +7773,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cow 1
       objectReference: {fileID: 0}
+    - target: {fileID: 449049208656984293, guid: b4c3c749a6ff70745956907996578b87, type: 3}
+      propertyPath: m_TagString
+      value: Cow1
+      objectReference: {fileID: 0}
     - target: {fileID: 784496100184227540, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_LocalPosition.x
       value: 220.39
@@ -7778,6 +7837,10 @@ PrefabInstance:
     - target: {fileID: 449049208656984293, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_Name
       value: Cow 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 449049208656984293, guid: b4c3c749a6ff70745956907996578b87, type: 3}
+      propertyPath: m_TagString
+      value: Cow3
       objectReference: {fileID: 0}
     - target: {fileID: 784496100184227540, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_LocalPosition.x
@@ -8118,6 +8181,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 6649558419134552556, guid: 2d3a85ecde41a8246a79669975912b74, type: 3}
+      propertyPath: m_Antialiasing
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6649558419134552556, guid: 2d3a85ecde41a8246a79669975912b74, type: 3}
+      propertyPath: m_RenderPostProcessing
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 9005220659476430818, guid: 2d3a85ecde41a8246a79669975912b74, type: 3}
       propertyPath: m_RootOrder
       value: 2
@@ -8822,3 +8893,4 @@ SceneRoots:
   - {fileID: 1359723004}
   - {fileID: 2126448329}
   - {fileID: 286199355}
+  - {fileID: 558500035}

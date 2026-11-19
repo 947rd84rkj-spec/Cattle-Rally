@@ -112,18 +112,53 @@ private bool startDoorTimer = false;
     //pickup collection
     void OnTriggerEnter(Collider coll)
     {
-        if(coll.gameObject.CompareTag("pickup"))
+        if(coll.gameObject.CompareTag("Cow1"))
         {
             PickupCollect.pickupAmount++;
 
             audio.PlayOneShot(pickupCollectSound);
 
             cow1.transform.position = cowSpawn1.position;
-            cow2.transform.position = cowSpawn2.position;
-            cow3.transform.position = cowSpawn3.position;
-            cow4.transform.position = cowSpawn4.position;
-            cow5.transform.position = cowSpawn5.position;
-            cow6.transform.position = cowSpawn6.position;
+        }
+    else if (coll.gameObject.CompareTag("Cow2"))
+        {
+           PickupCollect.pickupAmount++;
+
+            audio.PlayOneShot(pickupCollectSound);
+
+            cow2.transform.position = cowSpawn2.position; 
+        }
+    else if (coll.gameObject.CompareTag("Cow3"))
+        {
+           PickupCollect.pickupAmount++;
+
+            audio.PlayOneShot(pickupCollectSound);
+
+            cow3.transform.position = cowSpawn3.position; 
+        }
+    else if (coll.gameObject.CompareTag("Cow4"))
+        {
+           PickupCollect.pickupAmount++;
+
+            audio.PlayOneShot(pickupCollectSound);
+
+            cow4.transform.position = cowSpawn4.position; 
+        }
+    else if (coll.gameObject.CompareTag("Cow5"))
+        {
+           PickupCollect.pickupAmount++;
+
+            audio.PlayOneShot(pickupCollectSound);
+
+            cow5.transform.position = cowSpawn5.position; 
+        }
+    else if (coll.gameObject.CompareTag("Cow6"))
+        {
+           PickupCollect.pickupAmount++;
+
+            audio.PlayOneShot(pickupCollectSound);
+
+            cow6.transform.position = cowSpawn6.position; 
         }
     }
 

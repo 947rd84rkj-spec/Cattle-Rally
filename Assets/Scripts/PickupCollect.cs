@@ -15,6 +15,8 @@ public class PickupCollect : MonoBehaviour
     [SerializeField] Texture pickup2Tex;
     [SerializeField] Texture pickup3Tex;
     [SerializeField] Texture pickup4Tex;
+    [SerializeField] Texture pickup5Tex;
+    [SerializeField] Texture pickup6Tex;
     [SerializeField] Texture pickup0Tex;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -50,6 +52,14 @@ public class PickupCollect : MonoBehaviour
         else if(pickupAmount == 4)
         {
             hud.texture = pickup4Tex;
+        }
+        else if(pickupAmount == 5)
+        {
+            hud.texture = pickup5Tex;
+        }
+        else if(pickupAmount >= 6)
+        {
+            hud.texture = pickup6Tex;
         }
         else
         {
