@@ -14,6 +14,7 @@ TagManager:
   - Cow4
   - Cow5
   - Cow6
+  - Sign
   layers:
   - Default
   - TransparentFX
