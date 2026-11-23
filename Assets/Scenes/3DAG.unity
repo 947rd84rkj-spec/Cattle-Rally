@@ -3459,8 +3459,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 125, y: 210.8}
-  m_SizeDelta: {x: 80, y: 200}
+  m_AnchoredPosition: {x: 110, y: 1014}
+  m_SizeDelta: {x: 70, y: 96.7}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &734341339
 MonoBehaviour:
@@ -3482,7 +3482,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: ba7851f276e57489f835fbb62d09e2f8, type: 3}
+  m_Texture: {fileID: 2800000, guid: 90f7dff4b51ce4bcca7168a5cd9b1d37, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
@@ -4599,13 +4599,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f647ec0da86b99141b19f4dc17da4dee, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BatteryCollision
-  pickup1Tex: {fileID: 2800000, guid: 1722f7b7a1427446c82c18ca8eea179b, type: 3}
-  pickup2Tex: {fileID: 2800000, guid: 2b935da67c4214640be7bb935073c6e1, type: 3}
-  pickup3Tex: {fileID: 2800000, guid: 5dafa6a4ad3a142e0b20f6a25d69aaad, type: 3}
-  pickup4Tex: {fileID: 2800000, guid: fb837420ad314429c9fd7e00cd0f3b29, type: 3}
-  pickup5Tex: {fileID: 0}
-  pickup6Tex: {fileID: 0}
-  pickup0Tex: {fileID: 2800000, guid: ba7851f276e57489f835fbb62d09e2f8, type: 3}
+  pickup1Tex: {fileID: 2800000, guid: 63cdbfa94a4c041f39d9c8a8bcdcb606, type: 3}
+  pickup2Tex: {fileID: 2800000, guid: e4e8bd429adbd48beb9faa0a68e11712, type: 3}
+  pickup3Tex: {fileID: 2800000, guid: beb75d8f35d0b4ec79378a9a06a4db92, type: 3}
+  pickup4Tex: {fileID: 2800000, guid: 0df8decc67eba4804aa2323c002393fe, type: 3}
+  pickup5Tex: {fileID: 2800000, guid: b0d0ead87d7c64c0686bc26d843e9009, type: 3}
+  pickup6Tex: {fileID: 2800000, guid: 83273f6473ce9459895667d650094751, type: 3}
+  pickup0Tex: {fileID: 2800000, guid: 90f7dff4b51ce4bcca7168a5cd9b1d37, type: 3}
 --- !u!1001 &964217816
 PrefabInstance:
   m_ObjectHideFlags: 0
