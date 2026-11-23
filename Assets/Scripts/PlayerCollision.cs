@@ -87,6 +87,16 @@ private bool startDoorTimer = false;
 
             Time.timeScale = 0;
         }
+        if(hit.gameObject.CompareTag("Sign") && PickupCollect.pickupAmount >= 6)
+        {
+            TextHints.message = "All Cows Recovered!";
+            TextHints.textOn = true;
+        }
+        else if(hit.gameObject.CompareTag("Sign") && PickupCollect.pickupAmount < 6)
+        {
+            TextHints.message = "All 6 cows were startled and ran off, recover all of them";
+            TextHints.textOn = true;
+        }
 
     }
     // Custom open door method
