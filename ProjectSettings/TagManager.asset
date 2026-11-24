@@ -15,6 +15,7 @@ TagManager:
   - Cow5
   - Cow6
   - Sign
+  - water
   layers:
   - Default
   - TransparentFX

@@ -94,7 +94,7 @@ private bool startDoorTimer = false;
         }
         else if(hit.gameObject.CompareTag("Sign") && PickupCollect.pickupAmount < 6)
         {
-            TextHints.message = "All six cows were startled and ran off, recover all of them";
+            TextHints.message = "Recover all six cows.";
             TextHints.textOn = true;
         }
 
