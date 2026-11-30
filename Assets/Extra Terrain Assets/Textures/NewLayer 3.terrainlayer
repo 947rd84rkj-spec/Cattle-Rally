@@ -8,7 +8,7 @@ TerrainLayer:
   m_PrefabAsset: {fileID: 0}
   m_Name: NewLayer 3
   m_DiffuseTexture: {fileID: 2800000, guid: 91f7e8ee3d1654461aabd84b72f5afe9, type: 3}
-  m_NormalMapTexture: {fileID: 2800000, guid: b8096dae4ce5440a7928dd8d34378776, type: 3}
+  m_NormalMapTexture: {fileID: 0}
   m_MaskMapTexture: {fileID: 0}
   m_TileSize: {x: 2, y: 2}
   m_TileOffset: {x: 0, y: 0}

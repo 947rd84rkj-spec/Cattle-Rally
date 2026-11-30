@@ -2471,35 +2471,35 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 784496100184227540, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 334.172
+      value: 334.10107
       objectReference: {fileID: 0}
     - target: {fileID: 784496100184227540, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 47.918
+      value: 47.31136
       objectReference: {fileID: 0}
     - target: {fileID: 784496100184227540, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 350.963
+      value: 350.92612
       objectReference: {fileID: 0}
     - target: {fileID: 784496100184227540, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.5214427
+      value: 0.5260802
       objectReference: {fileID: 0}
     - target: {fileID: 784496100184227540, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0.087019615
+      value: -0.05210149
       objectReference: {fileID: 0}
     - target: {fileID: 784496100184227540, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.8372589
+      value: -0.844705
       objectReference: {fileID: 0}
     - target: {fileID: 784496100184227540, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.13972382
+      value: -0.08365724
       objectReference: {fileID: 0}
     - target: {fileID: 784496100184227540, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
-      value: -18.949
+      value: -11.312
       objectReference: {fileID: 0}
     - target: {fileID: 784496100184227540, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
@@ -3754,7 +3754,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 115.6001, y: 963.7}
-  m_SizeDelta: {x: 70, y: 96.7}
+  m_SizeDelta: {x: 128, y: 84.9}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &734341339
 MonoBehaviour:
@@ -3776,7 +3776,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: 90f7dff4b51ce4bcca7168a5cd9b1d37, type: 3}
+  m_Texture: {fileID: 2800000, guid: b685349d96d3c4577bf0de2aa6996b21, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
@@ -4928,13 +4928,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f647ec0da86b99141b19f4dc17da4dee, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BatteryCollision
-  pickup1Tex: {fileID: 2800000, guid: 63cdbfa94a4c041f39d9c8a8bcdcb606, type: 3}
-  pickup2Tex: {fileID: 2800000, guid: e4e8bd429adbd48beb9faa0a68e11712, type: 3}
-  pickup3Tex: {fileID: 2800000, guid: beb75d8f35d0b4ec79378a9a06a4db92, type: 3}
-  pickup4Tex: {fileID: 2800000, guid: 0df8decc67eba4804aa2323c002393fe, type: 3}
-  pickup5Tex: {fileID: 2800000, guid: b0d0ead87d7c64c0686bc26d843e9009, type: 3}
-  pickup6Tex: {fileID: 2800000, guid: 83273f6473ce9459895667d650094751, type: 3}
-  pickup0Tex: {fileID: 2800000, guid: 90f7dff4b51ce4bcca7168a5cd9b1d37, type: 3}
+  pickup1Tex: {fileID: 2800000, guid: d049ad4f6fb8245c7b9948f6aa97a20c, type: 3}
+  pickup2Tex: {fileID: 2800000, guid: d427cfda683e645a5ae9300fa9718fe9, type: 3}
+  pickup3Tex: {fileID: 2800000, guid: 6e3174ab8a7a944fbb26c276fad937e7, type: 3}
+  pickup4Tex: {fileID: 2800000, guid: 45ea5fd6074924e8db083ab93ae1ebd4, type: 3}
+  pickup5Tex: {fileID: 2800000, guid: 0420b4e7fddf84c27b197ab56c7f95df, type: 3}
+  pickup6Tex: {fileID: 2800000, guid: 3bb1dc6c2d9524044b80a7a7555bf83b, type: 3}
+  pickup0Tex: {fileID: 2800000, guid: b685349d96d3c4577bf0de2aa6996b21, type: 3}
 --- !u!1001 &964217816
 PrefabInstance:
   m_ObjectHideFlags: 0
