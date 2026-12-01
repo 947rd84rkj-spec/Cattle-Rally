@@ -16,6 +16,10 @@ TagManager:
   - Cow6
   - Sign
   - water
+  - Arch1
+  - Arch2
+  - Arch3
+  - Arch4
   layers:
   - Default
   - TransparentFX
