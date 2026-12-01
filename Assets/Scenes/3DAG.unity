@@ -1343,7 +1343,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -0.31, y: 0.69, z: 0.26}
-  m_LocalScale: {x: 0.17044722, y: 2.0379, z: 2.3188}
+  m_LocalScale: {x: 0.17044722, y: 2.7440324, z: 2.3188}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1362153789}
@@ -2778,6 +2778,37 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: abc00000000015315405747997608680, type: 3}
+--- !u!1 &588375941
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 588375942}
+  m_Layer: 0
+  m_Name: Cow Spawn 7
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &588375942
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 588375941}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 320.05, y: 0.99, z: 106.77}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &591427148
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7596,20 +7627,24 @@ PrefabInstance:
       value: Cow 2
       objectReference: {fileID: 0}
     - target: {fileID: 449049208656984293, guid: b4c3c749a6ff70745956907996578b87, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 449049208656984293, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_TagString
       value: Cow2
       objectReference: {fileID: 0}
     - target: {fileID: 784496100184227540, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 320.173
+      value: 320.15
       objectReference: {fileID: 0}
     - target: {fileID: 784496100184227540, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.177
+      value: 1.1
       objectReference: {fileID: 0}
     - target: {fileID: 784496100184227540, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 107.464
+      value: 107.38
       objectReference: {fileID: 0}
     - target: {fileID: 784496100184227540, guid: b4c3c749a6ff70745956907996578b87, type: 3}
       propertyPath: m_LocalRotation.w
@@ -11133,6 +11168,10 @@ MonoBehaviour:
   cowSpawn4: {fileID: 1359723004}
   cowSpawn5: {fileID: 2126448329}
   cowSpawn6: {fileID: 286199355}
+  Arch1: {fileID: 0}
+  Arch2: {fileID: 0}
+  Arch3: {fileID: 0}
+  Arch4: {fileID: 0}
 --- !u!82 &5393215579111688484
 AudioSource:
   m_ObjectHideFlags: 0
@@ -11490,3 +11529,4 @@ SceneRoots:
   - {fileID: 1756080017}
   - {fileID: 367869081}
   - {fileID: 899353752}
+  - {fileID: 588375942}

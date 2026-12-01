@@ -33,6 +33,17 @@ private bool startDoorTimer = false;
     [SerializeField] private Transform cowSpawn4;
     [SerializeField] private Transform cowSpawn5;
     [SerializeField] private Transform cowSpawn6;
+    
+    //Arches
+    [SerializeField] private GameObject Arch1;
+    [SerializeField] private GameObject Arch2;
+    [SerializeField] private GameObject Arch3;
+    [SerializeField] private GameObject Arch4;
+
+    private bool underArch1 = false;
+    private bool underArch2 = false;
+    private bool underArch3 = false;
+    private bool underArch4 = false;
 
     private bool isRespawning = false; 
 
@@ -169,6 +180,50 @@ private bool startDoorTimer = false;
             audio.PlayOneShot(pickupCollectSound);
 
             cow6.transform.position = cowSpawn6.position; 
+        }
+    // Arch Puzzle
+    if(coll.gameObject.CompareTag("Arch1"))
+        {
+            TextHints.message = "One";
+            TextHints.textOn = true;
+            underArch1 = true;
+        }
+    if(coll.gameObject.CompareTag("Arch2") && underArch1)
+        {
+            TextHints.message = "Two";
+            TextHints.textOn = true;
+            underArch2 = true;
+        }
+    else if (coll.gameObject.CompareTag("Arch2"))
+        {
+            TextHints.message = "Incorrect Order";
+            TextHints.textOn = true;
+        }
+    if(coll.gameObject.CompareTag("Arch3") && underArch2)
+        {
+            TextHints.message = "Three";
+            TextHints.textOn = true;
+            underArch3 = true;
+        }
+    else if (coll.gameObject.CompareTag("Arch3"))
+        {
+            TextHints.message = "Incorrect Order";
+            TextHints.textOn = true;
+            underArch1 = false;
+        }
+    if(coll.gameObject.CompareTag("Arch4") && underArch3)
+        {
+            TextHints.message = "Correct Order";
+            TextHints.textOn = true;
+            underArch4 = true;
+            cow2.SetActive(true);
+        }
+    else if (coll.gameObject.CompareTag("Arch4"))
+        {
+            TextHints.message = "Incorrect Order";
+            TextHints.textOn = true;
+            underArch1 = false;
+            underArch2 = false;
         }
     }
 
