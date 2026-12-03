@@ -13,7 +13,16 @@ public class GameSession : MonoBehaviour
     
     public void PlayGame()
     {
+        Cursor.visible = false;
+
         SceneManager.LoadScene(1);
+    }
+    
+    public void ReplayGame()
+    {
+        SceneManager.LoadScene(0);
+
+        Cursor.visible = true;
     }
 
     public void QuitGame()

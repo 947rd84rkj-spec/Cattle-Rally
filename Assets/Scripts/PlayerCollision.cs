@@ -1,5 +1,6 @@
 using UnityEngine;
 using System.Collections;
+using UnityEngine.SceneManagement;
 
 public class PlayerCollision : MonoBehaviour
 {
@@ -107,6 +108,7 @@ private bool startDoorTimer = false;
         {
             TextHints.message = "Recover all six cows.";
             TextHints.textOn = true;
+            SceneManager.LoadScene(2);
         }
 
     }
