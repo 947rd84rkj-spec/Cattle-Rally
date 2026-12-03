@@ -101,14 +101,12 @@ private bool startDoorTimer = false;
         }
         if(hit.gameObject.CompareTag("Sign") && PickupCollect.pickupAmount >= 6)
         {
-            TextHints.message = "All Cows Recovered!";
-            TextHints.textOn = true;
+            SceneManager.LoadScene(2);
         }
         else if(hit.gameObject.CompareTag("Sign") && PickupCollect.pickupAmount < 6)
         {
             TextHints.message = "Recover all six cows.";
             TextHints.textOn = true;
-            SceneManager.LoadScene(2);
         }
 
     }
