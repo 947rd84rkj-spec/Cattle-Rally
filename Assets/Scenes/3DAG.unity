@@ -2639,7 +2639,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 7b88a32e02e1dd648a4517e3a7b48f40, type: 3}
+    m_Font: {fileID: 12800000, guid: 6175e85c3ec20a14282f1bfab9043748, type: 3}
     m_FontSize: 111
     m_FontStyle: 0
     m_BestFit: 0
