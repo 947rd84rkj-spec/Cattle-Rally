@@ -17,6 +17,8 @@ private bool startDoorTimer = false;
 
 // Battery Sound
 [SerializeField] private AudioClip pickupCollectSound;
+[SerializeField] private AudioClip correctSound;
+[SerializeField] private AudioClip incorrectSound;
 
     //Spawn Point
     [SerializeField] private Transform spawnPoint;
@@ -186,35 +188,41 @@ private bool startDoorTimer = false;
         {
             TextHints.message = "One";
             TextHints.textOn = true;
+            audio.PlayOneShot(correctSound);
             underArch1 = true;
         }
     if(coll.gameObject.CompareTag("Arch2") && underArch1)
         {
             TextHints.message = "Two";
             TextHints.textOn = true;
+            audio.PlayOneShot(correctSound);
             underArch2 = true;
         }
     else if (coll.gameObject.CompareTag("Arch2"))
         {
             TextHints.message = "Incorrect Order";
+            audio.PlayOneShot(incorrectSound);
             TextHints.textOn = true;
         }
     if(coll.gameObject.CompareTag("Arch3") && underArch2)
         {
             TextHints.message = "Three";
             TextHints.textOn = true;
+            audio.PlayOneShot(correctSound);
             underArch3 = true;
         }
     else if (coll.gameObject.CompareTag("Arch3"))
         {
             TextHints.message = "Incorrect Order";
             TextHints.textOn = true;
+            audio.PlayOneShot(incorrectSound);
             underArch1 = false;
         }
     if(coll.gameObject.CompareTag("Arch4") && underArch3)
         {
             TextHints.message = "Correct Order";
             TextHints.textOn = true;
+            audio.PlayOneShot(correctSound);
             underArch4 = true;
             cow2.SetActive(true);
         }
@@ -222,6 +230,7 @@ private bool startDoorTimer = false;
         {
             TextHints.message = "Incorrect Order";
             TextHints.textOn = true;
+            audio.PlayOneShot(incorrectSound);
             underArch1 = false;
             underArch2 = false;
         }

@@ -11832,6 +11832,8 @@ MonoBehaviour:
   doorShutSound: {fileID: 8300000, guid: 31885ee7837c740449681079db8f5fa5, type: 3}
   doorOpenTime: 3
   pickupCollectSound: {fileID: 8300000, guid: a311cb85595889245994c35daadb2e0f, type: 3}
+  correctSound: {fileID: 8300000, guid: d78465d0eadbd491bb3899d60fea4871, type: 3}
+  incorrectSound: {fileID: 8300000, guid: 80193b82d21e24538b92fd4e4470839b, type: 3}
   spawnPoint: {fileID: 206497371}
   cow1: {fileID: 806123063}
   cow2: {fileID: 489283734}
