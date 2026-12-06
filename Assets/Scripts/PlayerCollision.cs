@@ -225,6 +225,11 @@ private bool startDoorTimer = false;
             underArch1 = false;
             underArch2 = false;
         }
+    if (PickupCollect.pickupAmount >= 6)
+        {
+            TextHints.message = "Return to base camp.";
+            TextHints.textOn = true;
+        }
     }
 
     private IEnumerator Respawn(float delay)
